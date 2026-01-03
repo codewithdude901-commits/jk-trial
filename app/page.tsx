@@ -9,7 +9,7 @@ import Team from '@/components/Home/Team'
 import { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Desgy Solutions',
+  title: "JK's Right Source",
 }
 
 export default function Home() {
