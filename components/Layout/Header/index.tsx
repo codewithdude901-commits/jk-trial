@@ -9,6 +9,7 @@ const menuItems = [
     { name: 'Features', href: '#features' },
     { name: 'Solutions', href: '#solutions' },
     { name: 'FAQ', href: '#faq' },
+    { name: 'Contact', href: '#contact' },
 ]
 
 export default function HeroHeader() {

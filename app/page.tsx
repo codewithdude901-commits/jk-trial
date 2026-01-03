@@ -1,6 +1,7 @@
 
 import Aboutus from '@/components/Home/AboutUs'
 import Beliefs from '@/components/Home/Beliefs'
+import { Contact } from '@/components/Home/Contact'
 import Dedicated from '@/components/Home/Dedicated'
 import Digital from '@/components/Home/Digital'
 import FAQ from '@/components/Home/FAQ'
@@ -22,6 +23,7 @@ export default function Home() {
       <Beliefs />
       <Team />
       <FAQ />
+      <Contact />
     </main>
   )
 }
